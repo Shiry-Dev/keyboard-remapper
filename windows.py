@@ -13,7 +13,7 @@ def run(config):
         _fields_=[('dx',w.LONG),('dy',w.LONG),('data',w.DWORD),('flags',w.DWORD),('time',w.DWORD),('extra',ptr)]
     class Union(c.Union): _fields_=[('ki',KI),('mi',MI)]
     class Input(c.Structure): _fields_=[('type',w.DWORD),('data',Union)]
-    mapping={chr(i).lower():i for i in range(65,91)} | {str(i):48+i for i in range(10)} | {'space':32,'semicolon':186,'comma':188,'dot':190,'slash':191,'left_meta':91,'right_meta':92,'left_ctrl':162,'right_ctrl':163,'left_alt':164,'right_alt':165,'left_shift':160,'right_shift':161,'left':37,'up':38,'right':39,'down':40,'home':36,'end':35,'page_up':33,'page_down':34,'delete':46,'f12':123}
+    mapping={chr(i).lower():i for i in range(65,91)} | {str(i):48+i for i in range(10)} | {'enter':13,'backspace':8,'esc':27,'space':32,'semicolon':186,'comma':188,'dot':190,'slash':191,'left_meta':91,'right_meta':92,'left_ctrl':162,'right_ctrl':163,'left_alt':164,'right_alt':165,'left_shift':160,'right_shift':161,'left':37,'up':38,'right':39,'down':40,'home':36,'end':35,'page_up':33,'page_down':34,'delete':46,'f12':123}
     reverse={v:k for k,v in mapping.items()}; marker=0x524D4150
     u.SendInput.argtypes=[w.UINT,c.POINTER(Input),c.c_int]; u.SendInput.restype=w.UINT
     def emit(key,pressed):
