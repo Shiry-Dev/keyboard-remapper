@@ -1,28 +1,28 @@
 {
-   "hold_ms":250,
-   "mods":{
-      "a":"left_meta",
-      "s":"left_alt",
-      "d":"left_ctrl",
-      "f":"left_shift",
-      "j":"right_shift",
-      "k":"right_ctrl",
-      "l":"right_alt",
-      "semicolon":"right_meta"
-   },
-   "layer_key":"space",
-   "navigation":{
-      "h":"left",
-      "j":"down",
-      "k":"up",
-      "l":"right",
-      "n":"home",
-      "m":"page_down",
-      "comma":"page_up",
-      "dot":"end",
-      "slash":"backspace",
-      "o":"enter",
-      "e":"esc",
-      "t":"tab"
-   }
+  "hold_ms": 150,
+  "mods": {
+    "a": "left_meta",
+    "s": "left_alt",
+    "d": "left_ctrl",
+    "f": "left_shift",
+    "j": "right_shift",
+    "k": "right_ctrl",
+    "l": "right_alt",
+    "semicolon": "right_meta"
+  },
+  "layer_key": "space",
+  "navigation": {
+    "h": "left",
+    "j": "down",
+    "k": "up",
+    "l": "right",
+    "n": "home",
+    "m": "page_down",
+    "comma": "page_up",
+    "dot": "end",
+    "slash": "backspace",
+    "o": "enter",
+    "e": "esc",
+    "t": "tab"
+  }
 }
